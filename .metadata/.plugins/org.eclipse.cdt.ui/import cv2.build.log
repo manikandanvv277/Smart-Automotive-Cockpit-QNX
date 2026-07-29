@@ -1,0 +1,7 @@
+19:51:10 **** Incremental Build of configuration aarch64le-debug for project import cv2 ****
+make -j12 all 
+make: *** No rule to make target 'build/aarch64le-debug/src/import.o', needed by 'build/aarch64le-debug/import'.  Stop.
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+
+19:51:10 Build Failed. 1 errors, 0 warnings. (took 90ms)
+

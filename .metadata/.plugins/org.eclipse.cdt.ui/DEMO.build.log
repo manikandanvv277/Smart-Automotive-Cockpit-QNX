@@ -1,0 +1,6 @@
+16:25:38 **** Incremental Build of configuration aarch64le-debug for project DEMO ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+16:25:39 Build Finished. 0 errors, 0 warnings. (took 110ms)
+

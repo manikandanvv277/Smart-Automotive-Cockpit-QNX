@@ -1,0 +1,50 @@
+# Build file for training exercise
+[virtual=x86_64,bios] .bootstrap = {
+    startup-x86
+    PATH=/proc/boot
+    LD_LIBRARY_PATH=/proc/boot:/lib
+    procnto-smp-instr
+}
+[autoso=list]
+
+[+script] .script = {
+    procmgr_symlink /proc/boot/ldqnx-64.so.2 /usr/lib/ldqnx-64.so.2
+    display_msg QNX Automotive Display Project boot image
+
+    devc-con -n4 &
+
+    reopen /dev/con1
+    [+session] sensor_sim &
+
+    reopen /dev/con2
+    [+session] instrument_cluster &
+
+    reopen /dev/con3
+    [+session] infotainment &
+
+    reopen /dev/con4
+    [+session] ksh &
+}
+
+libc.so
+libgcc_s.so.1
+ldqnx-64.so.2
+libsecpol.so
+devc-con
+pidin
+ksh
+toybox
+libregex.so
+libfsnotify.so
+/lib/libm.so.3=libm.so.3
+libm.so
+libz.so
+
+[type=link] ls=toybox
+[type=link] cat=toybox
+[type=link] rm=toybox
+
+# our three project binaries — mapping actual build output to image name
+C:/Users/Manikandan/ide-8.0-workspace/sensor_sim/build/x86_64-debug/sensor_sim=sensor_sim
+C:/Users/Manikandan/ide-8.0-workspace/instrument_cluster/build/x86_64-debug/instrument_cluster=instrument_cluster
+C:/Users/Manikandan/ide-8.0-workspace/infotainment/build/x86_64-debug/infotainment=infotainment

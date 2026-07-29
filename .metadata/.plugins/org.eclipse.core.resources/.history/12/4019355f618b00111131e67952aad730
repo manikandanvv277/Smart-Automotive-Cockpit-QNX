@@ -1,0 +1,43 @@
+#include <stdio.h>
+#include "warnings.h"
+
+void displayWarnings(VehicleData *car)
+{
+    int warning = 0;
+
+    printf("\n");
+    printf("=============================================================\n");
+    printf("                     ACTIVE WARNINGS\n");
+    printf("=============================================================\n\n");
+
+    if(car->fuel <= 20)
+    {
+        printf("[!] LOW FUEL\n");
+        warning = 1;
+    }
+
+    if(car->temperature >= 90)
+    {
+        printf("[!] ENGINE OVERHEAT\n");
+        warning = 1;
+    }
+
+    if(car->battery <= 11.8)
+    {
+        printf("[!] LOW BATTERY\n");
+        warning = 1;
+    }
+
+    if(car->speed >= 100)
+    {
+        printf("[!] OVER SPEED\n");
+        warning = 1;
+    }
+
+    if(!warning)
+    {
+        printf("No Active Warnings\n");
+    }
+
+    printf("\n=============================================================\n");
+}

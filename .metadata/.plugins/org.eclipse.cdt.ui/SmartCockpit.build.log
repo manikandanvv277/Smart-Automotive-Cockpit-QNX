@@ -1,0 +1,6 @@
+21:12:36 **** Incremental Build of configuration aarch64le-debug for project SmartCockpit ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+21:12:37 Build Finished. 0 errors, 0 warnings. (took 116ms)
+

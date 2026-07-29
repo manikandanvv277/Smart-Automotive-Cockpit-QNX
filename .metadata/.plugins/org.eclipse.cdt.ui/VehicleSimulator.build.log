@@ -1,0 +1,6 @@
+21:12:31 **** Incremental Build of configuration aarch64le-debug for project VehicleSimulator ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+21:12:31 Build Finished. 0 errors, 0 warnings. (took 109ms)
+

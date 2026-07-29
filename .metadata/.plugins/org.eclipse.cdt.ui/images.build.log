@@ -1,0 +1,47 @@
+16:25:25 **** Build of configuration Default for project images ****
+make -k all 
+mkifs -v training_image.build training_image.ifs
+  Offset     Size    Entry   Ramoff     Target=Host
+  400000      f30        0     ----     *.boot=C:/Users/Manikandan/qnx800/target/qnx/x86_64/boot/sys\bios.boot
+  400f30      100     ----     ----     Startup-header
+  401030    2ff78   403008     ----     startup.*=C:\Users\MANIKA~1\AppData\Local\Temp/mkxfs.mpdonx
+  430078       5c     ----     ----     Image-header
+  4300d4      710     ----     ----     Image-directory
+    ----     ----     ----     ----     Root-dirent
+  4307e4      250     ----     ----     proc/boot/.script=C:\Users\MANIKA~1\AppData\Local\Temp/mkxfs.9lVK7d
+    ----     ----     ----     ----     proc/boot/ls -> toybox
+    ----     ----     ----     ----     proc/boot/cat -> toybox
+    ----     ----     ----     ----     proc/boot/rm -> toybox
+    ----     ----     ----     ----         proc
+    ----     ----     ----     ----         proc/boot
+    ----     ----     ----     ----         lib
+  431000    e3000 ffff800000045ade     ----     proc/boot/procnto-smp-instr=C:\Users\MANIKA~1\AppData\Local\Temp/mkxfs.RWd2Yv
+  514000    ad000        0     ----     proc/boot/libc.so.6=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libc.so
+    ----     ----     ----     ----     proc/boot/libc.so -> libc.so.6
+  5c1000    1e000        0     ----     proc/boot/libgcc_s.so.1=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libgcc_s.so.1
+    ----     ----     ----     ----     proc/boot/libgcc_s.so -> libgcc_s.so.1
+  5df000    3a000     5260     ----     proc/boot/ldqnx-64.so.2=C:/Users/Manikandan/qnx800/target/qnx/x86_64/usr/lib\ldqnx-64.so.2
+    ----     ----     ----     ----     proc/boot/ldqnx-64.so -> ldqnx-64.so.2
+  619000     6000        0     ----     proc/boot/libsecpol.so.1=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libsecpol.so
+    ----     ----     ----     ----     proc/boot/libsecpol.so -> libsecpol.so.1
+  61f000    1a000     3f80     ----     proc/boot/devc-con=C:/Users/Manikandan/qnx800/target/qnx/x86_64/sbin\devc-con
+  639000    19000     5510     ----     proc/boot/pidin=C:/Users/Manikandan/qnx800/target/qnx/x86_64/bin\pidin
+  652000    43000     6bc0     ----     proc/boot/ksh=C:/Users/Manikandan/qnx800/target/qnx/x86_64/bin\ksh
+  695000    58000     7ce0     ----     proc/boot/toybox=C:/Users/Manikandan/qnx800/target/qnx/x86_64/usr/bin\toybox
+  6ed000    12000        0     ----     proc/boot/libregex.so.1=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libregex.so
+    ----     ----     ----     ----     proc/boot/libregex.so -> libregex.so.1
+  6ff000     d000        0     ----     proc/boot/libfsnotify.so.1=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libfsnotify.so
+    ----     ----     ----     ----     proc/boot/libfsnotify.so -> libfsnotify.so.1
+  70c000    38000        0     ----     lib/libm.so.3=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libm.so.3
+    ----     ----     ----     ----     lib/libm.so -> libm.so.3
+  744000    38000        0     ----     proc/boot/libm.so.3=C:/Users/Manikandan/qnx800/target/qnx/x86_64/lib\libm.so
+    ----     ----     ----     ----     proc/boot/libm.so -> libm.so.3
+  77c000    1b000        0     ----     proc/boot/libz.so.2=C:/Users/Manikandan/qnx800/target/qnx/x86_64/usr/lib\libz.so
+    ----     ----     ----     ----     proc/boot/libz.so -> libz.so.2
+  797000     2000      800     ----     proc/boot/sensor_sim=C:/Users/Manikandan/ide-8.0-workspace/sensor_sim/build/x86_64-debug/sensor_sim
+  799000     2000      7b0     ----     proc/boot/instrument_cluster=C:/Users/Manikandan/ide-8.0-workspace/instrument_cluster/build/x86_64-debug/instrument_cluster
+  79b000     2000      6d0     ----     proc/boot/infotainment=C:/Users/Manikandan/ide-8.0-workspace/infotainment/build/x86_64-debug/infotainment
+  79d000       44     ----     ----     Image-trailer
+
+16:25:27 Build Finished. 0 errors, 0 warnings. (took 2s.72ms)
+

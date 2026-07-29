@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include "vehicle_data.h"
+#include "dashboard.h"
+
+int main(void)
+{
+    VehicleData car;
+
+    /* Vehicle Initial Values */
+    car.speed = 0;
+    car.rpm = 0;
+    car.fuel = 100;
+    car.battery = 12.6;
+    car.temperature = 30;
+
+    car.gear = 'P';
+
+    car.door = 0;
+    car.seatbelt = 1;
+    car.brake = 0;
+    car.headlight = 0;
+    car.leftIndicator = 0;
+    car.rightIndicator = 0;
+
+    displayDashboard(&car);
+
+    return 0;
+}

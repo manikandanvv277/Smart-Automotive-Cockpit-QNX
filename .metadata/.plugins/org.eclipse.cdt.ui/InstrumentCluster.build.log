@@ -1,0 +1,7 @@
+14:15:48 **** Incremental Build of configuration aarch64le-debug for project InstrumentCluster ****
+make -j12 all 
+make: Interrupt/Exception caught (code = 0xc0000005, addr = 0x00007ff80e64bb58)
+"make -j12 all" terminated with exit code 255. Build might be incomplete.
+
+14:15:48 Build Finished. 0 errors, 0 warnings. (took 105ms)
+

@@ -1,0 +1,6 @@
+15:17:49 **** Incremental Build of configuration x86_64-debug for project sensor_sim ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+
+15:17:50 Build Finished. 0 errors, 0 warnings. (took 97ms)
+

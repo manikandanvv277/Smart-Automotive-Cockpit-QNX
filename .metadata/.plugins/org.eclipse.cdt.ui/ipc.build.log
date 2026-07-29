@@ -1,0 +1,6 @@
+16:15:07 **** Incremental Build of configuration Default for project ipc ****
+make -k all 
+make: Nothing to be done for 'all'.
+
+16:15:07 Build Finished. 0 errors, 0 warnings. (took 107ms)
+

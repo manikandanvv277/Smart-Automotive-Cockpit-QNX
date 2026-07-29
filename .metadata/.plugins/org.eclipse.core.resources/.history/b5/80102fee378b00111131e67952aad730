@@ -1,0 +1,2 @@
+int startServer(void);
+int waitForClient(int serverSocket);

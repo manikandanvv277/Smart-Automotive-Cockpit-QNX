@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<trgtproject id="com.qnx.tools.ide.target.core.target">
+    <data>
+        <item id="com.qnx.tools.ide.target">
+            <qconnostype value="nto"/>
+            <project>
+                <name value="10.0.0.2"/>
+            </project>
+            <qconnguid value="f774c013-6c87-44f6-969b-93d7eca7e9a1"/>
+            <qconnhostname value="10.0.0.2"/>
+            <targettmpdir value="/tmp"/>
+            <qconnport value="8000"/>
+        </item>
+    </data>
+</trgtproject>

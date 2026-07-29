@@ -1,0 +1,7 @@
+11:27:08 **** Incremental Build of configuration aarch64le-debug for project receiver.c ****
+make -j12 all 
+qcc -Vgcc_ntoaarch64le -c -Wp,-MMD,build/aarch64le-debug/src/receiver.c.d,-MT,build/aarch64le-debug/src/receiver.c.o -o build/aarch64le-debug/src/receiver.c.o  -Wall -fmessage-length=0 -g -O0 -fno-builtin  src/receiver.c.c
+qcc -Vgcc_ntoaarch64le -o build/aarch64le-debug/receiver.c   build/aarch64le-debug/src/receiver.c.o  
+
+11:27:11 Build Finished. 0 errors, 0 warnings. (took 2s.820ms)
+

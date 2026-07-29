@@ -1,0 +1,44 @@
+#include <stdio.h>
+#include <unistd.h>
+#include "vehicle_data.h"
+#include "dashboard.h"
+
+int main(void)
+{
+    VehicleData car;
+
+    car.speed = 0;
+    car.rpm = 0;
+    car.fuel = 100;
+    car.battery = 12.6;
+    car.temperature = 30;
+
+    car.gear = 'P';
+
+    car.door = 0;
+    car.seatbelt = 1;
+    car.brake = 0;
+    car.headlight = 0;
+    car.leftIndicator = 0;
+    car.rightIndicator = 0;
+
+    while(1)
+    {
+        system("clear");
+
+        displayDashboard(&car);
+
+        sleep(1);
+
+        car.speed += 10;
+        car.rpm += 500;
+
+        if(car.speed > 120)
+            car.speed = 0;
+
+        if(car.rpm > 6000)
+            car.rpm = 0;
+    }
+
+    return 0;
+}

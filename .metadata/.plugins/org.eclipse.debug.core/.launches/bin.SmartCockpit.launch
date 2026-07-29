@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="com.qnx.tools.ide.qde.ui.QDELaunch">
+    <booleanAttribute key="auto_pick_program" value="false"/>
+    <stringAttribute key="com.qnx.tools.ide.qde.core.TARGET_ATTR" value="10.0.0.1"/>
+    <booleanAttribute key="defaults_pending" value="true"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROGRAM_NAME" value="build/aarch64le-debug/SmartCockpit"/>
+    <stringAttribute key="org.eclipse.cdt.launch.PROJECT_ATTR" value="SmartCockpit"/>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_PATHS">
+        <listEntry value="/SmartCockpit"/>
+        <listEntry value="/SmartCockpit/build/aarch64le-debug/SmartCockpit"/>
+    </listAttribute>
+    <listAttribute key="org.eclipse.debug.core.MAPPED_RESOURCE_TYPES">
+        <listEntry value="4"/>
+        <listEntry value="1"/>
+    </listAttribute>
+</launchConfiguration>

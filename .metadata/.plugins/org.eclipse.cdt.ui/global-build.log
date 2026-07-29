@@ -1,0 +1,10 @@
+21:12:23 **** Incremental Build of configuration aarch64le-debug for project VehicleSimulator ****
+make -j12 all 
+qcc -Vgcc_ntoaarch64le -c -Wp,-MMD,build/aarch64le-debug/src/simulator.d,-MT,build/aarch64le-debug/src/simulator.o -o build/aarch64le-debug/src/simulator.o  -Wall -fmessage-length=0 -g -O0 -fno-builtin  src/simulator.c
+qcc -Vgcc_ntoaarch64le -o build/aarch64le-debug/VehicleSimulator   build/aarch64le-debug/src/VehicleSimulator.o build/aarch64le-debug/src/network.o build/aarch64le-debug/src/simulator.o build/aarch64le-debug/src/vehicle_data.o  -lsocket
+21:12:31 **** Incremental Build of configuration aarch64le-debug for project VehicleSimulator ****
+make -j12 all 
+make: Nothing to be done for 'all'.
+21:12:36 **** Incremental Build of configuration aarch64le-debug for project SmartCockpit ****
+make -j12 all 
+make: Nothing to be done for 'all'.
